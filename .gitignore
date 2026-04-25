@@ -29,3 +29,11 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+
+.finetune_out/
+.model_weights/
+.results/
+.results_finetuned/
+.results_selftrain/
+.results_test_patient1/
+.results_train_out/
