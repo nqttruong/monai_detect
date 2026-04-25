@@ -1,0 +1,13 @@
+torch
+torchvision
+torchaudio
+monai[all]==1.3.0
+pydicom
+SimpleITK
+nibabel
+scipy
+scikit-image
+matplotlib
+pandas
+tqdm
+fire
